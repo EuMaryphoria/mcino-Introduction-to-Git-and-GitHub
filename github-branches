@@ -1,0 +1,13 @@
+Command:
+```bash
+git branch -a
+```
+
+Terminal output:
+```text
+  bug-fix-typo
+* main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/bug-fix-typo
+  remotes/origin/main
+```
